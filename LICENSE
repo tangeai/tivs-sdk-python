@@ -1,0 +1,159 @@
+Tange AI Commercial SDK Binary Distribution and Evaluation License
+探鸽智能商业 SDK 二进制分发与评估许可协议
+
+Copyright (c) 2026 Shenzhen Tange AI Technology Co., Ltd.
+版权所有 (c) 2026 深圳市探鸽智能科技有限公司。保留所有权利。
+
+================================================================================
+中文版（以中文版为准）
+================================================================================
+
+在使用、下载、集成或分发本仓库中的软件开发工具包（包括预编译二进制文件、动态/静态库、
+Wheel 包、WASM/压缩产物、头文件、模拟器及配套文档，统称“本 SDK”）之前，请仔细阅读本
+协议。您下载、安装、集成或分发本 SDK，即表示您（及您所代表的法律主体）同意受本协议
+全部条款的约束。
+
+1. 专有非开源许可性质
+   本 SDK 为深圳市探鸽智能科技有限公司（“探鸽智能”）拥有完整知识产权的专有商业软件，
+   仅以二进制/目标码及配套接口文件形式提供。本 SDK 并非开源软件，不授予任何源代码获
+   取或修改权利，亦不适用 Apache-2.0、MIT、GPL、LGPL 或其他任何开源软件许可证。
+
+2. 有限免费集成与分发许可
+   在您遵守本协议的前提下，探鸽智能授予您一项有限的、非独占的、不可转让的、可撤销的、
+   免许可费的许可，允许您：
+   (a) 仅为对接、评估、测试或使用探鸽智能 TIVS / TiRTC 平台服务之目的，下载、安装并
+       将本 SDK 集成至您自有或经授权开发的软硬件产品中；
+   (b) 将未经修改的本 SDK 二进制文件作为您上述软硬件产品的内置组件，随成品向您的下游
+       客户或终端用户分发，前提是您必须完整保留本 SDK 中的全部版权声明及随附的第三方
+       开源组件声明（THIRD_PARTY_NOTICES.md）。
+   如您与探鸽智能或其关联方另行签署了正式书面商业协议（如《探鸽 TIVS 合作协议》等），
+   该书面协议与本协议存在冲突的，以另行签署的书面商业协议为准。
+
+3. 明确禁止行为
+   除非适用法律有强制性规定且不可约定排除，您不得（亦不得允许任何第三方）：
+   (a) 对本 SDK 进行反编译、反汇编、逆向工程、脱壳、解密或试图还原其源代码、底层算法
+       或私有通信协议；
+   (b) 脱离探鸽智能平台服务，将本 SDK 作为独立 SDK/组件单独转售、出租、再许可或对外
+       分发，或利用本 SDK 对接未经授权的第三方平台或构建与探鸽智能构成竞争的服务；
+   (c) 删除、遮挡或篡改本 SDK 中的任何版权声明、商标标识、专有提示或第三方开源声明；
+   (d) 将本 SDK 用于违反适用法律法规、数据与隐私保护法规（包括《个人信息保护法》、
+       GDPR 等）或出口管制规定的用途。
+
+4. 第三方开源组件与标准必要专利（SEP）免责
+   (a) 第三方开源组件：本 SDK 可能包含若干遵循各自独立开源许可的第三方开源组件，具体
+       清单与许可全文详见本仓库随附的 THIRD_PARTY_NOTICES.md，您分发时须遵守其声明
+       要求。
+   (b) 第三方标准必要专利免责：本协议不以明示或默示方式授予任何第三方专利或音视频编
+       解码标准必要专利（SEP，包括但不限于 H.264/AVC、H.265/HEVC、AAC 等及相关专利
+       池）许可。您应自行负责为您的商业成品取得所需的第三方专利许可，或优先调用操作
+       系统/芯片硬件原厂已涵盖许可的原生编解码能力。
+
+5. 知识产权与商标保留
+   本 SDK 的全部所有权、著作权、专利权、商业秘密及其他知识产权均归探鸽智能及其许可方
+   独家所有。未经探鸽智能事先书面同意，本协议不授予您使用“探鸽”、“探鸽智能”、“Tange”、
+   “Tange.ai”、“TIVS”、“TiRTC”或任何相关商号、商标及标识的权利。
+
+6. 无担保与责任上限
+   除非双方另行签署的书面商业协议或 SLA 另有明确约定，本 SDK 按“现状（AS IS）”提供，
+   不附带任何明示或默示的担保（包括但不限于适销性、特定用途适用性及不侵权担保）。
+   在适用法律允许的最大范围内，探鸽智能不对任何间接损失、附带损失、惩罚性赔偿、利润
+   损失、商誉损失或数据丢失承担责任；在无另行签署的付费商业协议情形下，探鸽智能因本
+   协议承担的累计最高责任总额不超过人民币 1,000 元（或等值 150 美元）。
+
+7. 终止、安全联络与适用法律
+   (a) 违约终止：您违反本协议任何条款的，本协议项下的全部授权自动终止，您须立即停止
+       集成与分发并销毁未分发的本 SDK 副本。
+   (b) 安全漏洞与合规联络：如发现安全漏洞或有许可合规咨询，请联系 security@tange.ai。
+   (c) 法律适用与管辖：本协议适用中华人民共和国法律（不含冲突法规则）。因本协议引起
+       或与本协议有关的任何争议，均提交中华人民共和国广东省深圳市南山区人民法院排他
+       管辖。
+   (d) 语言效力：本协议以中英文双语订立，中英文版本如有任何不一致，以中文版为准。
+
+================================================================================
+ENGLISH VERSION (For Reference; Chinese Version Prevails)
+================================================================================
+
+Please read this License carefully before downloading, installing, integrating,
+or redistributing the Software Development Kit contained in this repository
+(including precompiled binaries, static/dynamic libraries, Python wheels,
+WASM/minified bundles, header files, simulators, and accompanying documentation,
+collectively the "SDK"). By downloading, installing, integrating, or
+redistributing the SDK, you (and the legal entity you represent) agree to be
+bound by all terms of this License.
+
+1. Proprietary Non-Open-Source Nature
+   The SDK is proprietary commercial software owned by Shenzhen Tange AI
+   Technology Co., Ltd. ("Tange AI") and is provided strictly in binary/object-
+   code and interface form. The SDK is NOT open-source software; no source code
+   rights are granted, and no open-source license (including Apache-2.0, MIT,
+   GPL, or LGPL) applies to the SDK.
+
+2. Limited Free Integration and Redistribution Grant
+   Subject to your compliance with this License, Tange AI grants you a limited,
+   non-exclusive, non-transferable, revocable, royalty-free license to:
+   (a) download, install, evaluate, test, and integrate the SDK into your own
+       hardware or software products solely for connecting to and interoperating
+       with Tange AI's TIVS / TiRTC platform services; and
+   (b) redistribute the SDK in unmodified binary form solely as an embedded
+       component of your integrated hardware or software products to your
+       downstream customers or end-users, provided that you retain all copyright
+       notices and the accompanying THIRD_PARTY_NOTICES.md file intact.
+   If you have executed a separate written commercial agreement with Tange AI
+   or its affiliates (e.g., a TIVS Master Cooperation Agreement), the terms of
+   that separate written agreement shall prevail in the event of any conflict.
+
+3. Restrictions
+   Except to the non-waivable extent permitted by mandatory applicable law, you
+   shall not (and shall not permit any third party to):
+   (a) reverse engineer, decompile, disassemble, unpack, decrypt, or attempt to
+       derive source code, underlying algorithms, or proprietary protocols from
+       the SDK;
+   (b) resell, lease, sublicense, or redistribute the SDK on a standalone basis
+       detached from Tange AI platform services, or use the SDK to connect to
+       unauthorized third-party platforms or build a competing product/service;
+   (c) remove, obscure, or alter any copyright notices, trademark markings,
+       proprietary legends, or third-party open-source attribution notices; or
+   (d) use the SDK in violation of applicable laws, data protection regulations
+       (including PIPL and GDPR), or export control laws.
+
+4. Third-Party Open-Source Components & SEP Disclaimer
+   (a) Third-Party Components: The SDK may contain third-party open-source
+       components governed by their respective licenses as documented in
+       THIRD_PARTY_NOTICES.md, which you must comply with upon redistribution.
+   (b) Standard Essential Patents (SEP) Disclaimer: Nothing in this License
+       grants any express or implied license under any third-party patents or
+       standard essential patents (including without limitation H.264/AVC,
+       H.265/HEVC, AAC, or related codec patent pools). You are solely
+       responsible for obtaining any third-party patent licenses required for
+       your commercial end products, or using native OS/hardware codecs covered
+       by device or OS vendors.
+
+5. Intellectual Property and Trademarks
+   All right, title, and interest in and to the SDK remain exclusively with
+   Tange AI and its licensors. Nothing in this License grants any right to use
+   "探鸽", "探鸽智能", "Tange", "Tange.ai", "TIVS", "TiRTC", or any related
+   trademarks, trade names, or logos without Tange AI's prior written consent.
+
+6. Disclaimer of Warranty and Limitation of Liability
+   Unless expressly stated in a separate signed commercial agreement or SLA,
+   the SDK is provided "AS IS" without warranty of any kind, express or implied,
+   including warranties of merchantability, fitness for a particular purpose,
+   or non-infringement. To the maximum extent permitted by applicable law, in
+   no event shall Tange AI be liable for any indirect, incidental, special,
+   punitive, or consequential damages, or loss of profits, goodwill, or data;
+   and absent a separate paid commercial agreement, Tange AI's aggregate
+   liability under this License shall not exceed RMB 1,000 (or USD 150).
+
+7. Termination, Security Contact, and Governing Law
+   (a) Termination: Any breach of this License automatically terminates your
+       rights hereunder, upon which you must immediately cease integration and
+       redistribution and destroy unused copies of the SDK.
+   (b) Security & Compliance Contact: For security vulnerability reports or
+       licensing inquiries, please contact security@tange.ai.
+   (c) Governing Law & Jurisdiction: This License is governed by the laws of the
+       People's Republic of China (excluding conflict-of-laws rules). Any
+       dispute arising out of or relating to this License shall be submitted to
+       the exclusive jurisdiction of the People's Court of Nanshan District,
+       Shenzhen, Guangdong Province, PRC.
+   (d) Language: This License is executed in Chinese and English. In case of
+       any discrepancy, the Chinese version shall prevail.
